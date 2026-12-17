@@ -1,6 +1,10 @@
 {
-  "version": "1.0.0",
-  "date": "2026-12-16",
-  "url": "ССЫЛКА_НА_SETUP_ИЗ_RELEASES",
-  "notes": ["Первый релиз RojaShop Launcher", "Автообновление портов в один клик", "Ключ активируется один раз и привязывается к ПК"]
+  "version": "1.0.1",
+  "date": "2026-12-17",
+  "url": "https://github.com/RojaShopRuPlayerok/rojashop-launcher/releases/download/v1.0.1/RojaShop-Launcher-Setup-1.0.1.exe",
+  "notes": [
+    "Обновление лаунчера теперь прямо внутри окна, с прогрессом",
+    "Карточки обновлений портов пишутся человеческим языком",
+    "Discord-статус «Играет в GTA 6 RojaShop»"
+  ]
 }
